@@ -98,7 +98,7 @@ public final class MiraChats extends JavaPlugin {
             return true;
         }
 
-        sender.sendMessage("§5§lMiraChats §8>> §fVersion §d" + getPluginMeta().getVersion());
+        sender.sendMessage("§5§lMiraChats §8>> §fVersion §d" + getDescription().getVersion());
         sender.sendMessage("§7[item]: §f" + state("item-link.enabled"));
         sender.sendMessage("§7[inv]: §f" + state("inventory-link.enabled"));
         sender.sendMessage("§7[enderchest]: §f" + state("enderchest-link.enabled"));
