@@ -1,6 +1,6 @@
 # MiraChats
 
-Rich chat enhancements for the Mira ecosystem.
+MiraChats enhances normal player chat with native item hover previews, clickable read-only inventory and Enderchest snapshots, player mentions, optional local/global channels, and faction prefixes while preserving the existing chat formatter.
 
 ## Downloads and compatibility
 
@@ -9,11 +9,31 @@ Rich chat enhancements for the Mira ecosystem.
 | **Paper 1.18.2** | 17 | `MiraChats_1.18.2.jar` | [Download 1.18.2 JAR](https://github.com/FiveSOCE/Mira-Chats/releases/download/dev-1.18.2/MiraChats_1.18.2.jar) |
 | **Paper 1.21.11–26.2** | Java 21 baseline; Paper 26.2 may require Java 25 | Not yet published | [Check releases](https://github.com/FiveSOCE/Mira-Chats/releases) |
 
-**Build status:** Version-specific direct links are provided where published. A GitHub Actions or Releases link means the corresponding versioned JAR has not been verified. Compilation alone does not establish in-game compatibility; intermediate versions 1.19–1.21.10 remain unverified unless specifically documented.
-
-**Installation:** Back up plugin data, remove older JAR copies and install only the build matching your server. Never install both builds together.
+**Release status:** The Paper 1.18.2 JAR is directly linked above. A direct modern release JAR is not yet verified or published, so the modern row links to releases rather than implying an available download. Compiled compatibility does not guarantee in-game testing. Paper 1.19–1.21.10 is not verified.
 
 [Legacy source](https://github.com/FiveSOCE/Mira-Chats/tree/compat/1.18.2) · [Modern source](https://github.com/FiveSOCE/Mira-Chats) · [All releases](https://github.com/FiveSOCE/Mira-Chats/releases)
+
+## Dependencies and installation
+
+**Version compatibility:** Paper **1.18.2** uses Java **17** and the legacy release. The modern line targets **Paper 1.21.11–26.2** with Java 21 as its baseline; the actual modern server may require Java 25. Use only a verified build for your server.
+
+**Safe upgrade:** Never install both builds simultaneously. Back up plugin data before replacing the JAR.
+
+- **Required:** Paper matching the chosen release and the correct Java runtime. The plugin descriptor does not declare a hard dependency on another plugin.
+- **Optional integrations:** EssentialsX, EssentialsXChat, LuckPerms, Vault, PlaceholderAPI, MiraTags, MiraCore and MiraFactions. These are declared as soft dependencies.
+- **Chat formatting:** EssentialsXChat can remain responsible for the standard chat format; MiraChats adds rich components and optional faction prefixes without replacing the standard prefix/name format.
+
+## Permissions
+
+| Permission | Default | Purpose |
+| --- | --- | --- |
+| `mirachats.item` | Everyone | Share the held item with `[item]` and native hover information. |
+| `mirachats.inventory` | Everyone | Link read-only inventory snapshots using `[inv]`. |
+| `mirachats.enderchest` | Everyone | Link read-only Enderchest snapshots using `[enderchest]`. |
+| `mirachats.mentions` | Everyone | Use clickable online-player mentions. |
+| `mirachats.channel` | Everyone | Use `/mchannel`. |
+| `mirachats.admin` | OP | Access diagnostics via `/mirachats`. |
+| `mirachats.*` | OP | Grant all MiraChats permissions. |
 
 ## Rich chat features
 
@@ -81,26 +101,6 @@ Examples:
 
 The faction prefix is controlled by the `factions` section in `config.yml`.
 
-## Compatibility
-
-- Paper 1.21.x / Java 21
-- EssentialsX / EssentialsXChat
-- LuckPerms
-- Vault / VaultUnlocked
-- PlaceholderAPI
-- MiraTags
-- MiraCore
-
-## Permissions
-
-- `mirachats.item`
-- `mirachats.inventory`
-- `mirachats.enderchest`
-- `mirachats.mentions`
-- `mirachats.channel`
-- `mirachats.admin`
-- `mirachats.*`
-
 ## Diagnostics
 
 Operators can run:
@@ -113,15 +113,12 @@ On a server using EssentialsXChat it should report:
 
 Set `debug: true` in `plugins/MiraChats/config.yml` for rich-chat logging.
 
-## Dependencies and installation
-
-- **Required:** No mandatory plugin dependencies declared; matching Paper version and Java runtime.
-- **Optional integrations:** None declared.
-- Back up plugin data, remove old JARs, and restart after installing the appropriate release.
-
 ## Commands
 
 | Command | Purpose |
 | --- | --- |
-| `/mirachats` | MiraChats diagnostics and internal snapshot viewer. |
-| `/mchannel` | Select MiraChats chat channel mode. |
+| `/mirachats` | Plugin diagnostics and internal snapshot viewer. |
+| `/mchannel auto` | Use the normal chat scope. |
+| `/mchannel global` | Send to all online players. |
+| `/mchannel local` | Chat within the configured local radius. |
+| `/mch <auto\|global\|local>` | Alias for `/mchannel`. |
