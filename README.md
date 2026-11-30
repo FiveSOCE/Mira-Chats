@@ -7,15 +7,15 @@ MiraChats enhances normal player chat with native item hover previews, clickable
 | Server target | Java | Final JAR name | Download |
 | --- | --- | --- | --- |
 | **Paper 1.18.2** | 17 | `MiraChats_1.18.2.jar` | [Download 1.18.2 JAR](https://github.com/FiveSOCE/Mira-Chats/releases/download/dev-1.18.2/MiraChats_1.18.2.jar) |
-| **Paper 1.21.11–26.2** | Java 21 baseline; Paper 26.2 may require Java 25 | Not yet published | [Check releases](https://github.com/FiveSOCE/Mira-Chats/releases) |
+| **Paper 1.21.11–26.3** | Java 21 baseline; Paper 26.3 requires Java 25 | `MiraChats_1.21.11-26.3.jar` | [Modern releases (26.3 CI pending)](https://github.com/FiveSOCE/Mira-Chats/releases) |
 
-**Release status:** The Paper 1.18.2 JAR is directly linked above. A direct modern release JAR is not yet verified or published, so the modern row links to releases rather than implying an available download. Compiled compatibility does not guarantee in-game testing. Paper 1.19–1.21.10 is not verified.
+**Release status:** The Paper 1.18.2 JAR is directly linked above. The 26.3 modern JAR is pending CI validation and release publication; the modern row links to releases rather than a potentially missing asset. Compiled compatibility does not guarantee in-game testing. Paper 1.19–1.21.10 is not verified.
 
 [Legacy source](https://github.com/FiveSOCE/Mira-Chats/tree/compat/1.18.2) · [Modern source](https://github.com/FiveSOCE/Mira-Chats) · [All releases](https://github.com/FiveSOCE/Mira-Chats/releases)
 
 ## Dependencies and installation
 
-**Version compatibility:** Paper **1.18.2** uses Java **17** and the legacy release. The modern line targets **Paper 1.21.11–26.2** with Java 21 as its baseline; the actual modern server may require Java 25. Use only a verified build for your server.
+**Version compatibility:** Paper **1.18.2** uses Java **17** and the legacy release. The modern line targets **Paper 1.21.11–26.3** with Java 21 as its baseline; the actual modern server may require Java 25. Use only a verified build for your server.
 
 **Safe upgrade:** Never install both builds simultaneously. Back up plugin data before replacing the JAR.
 
