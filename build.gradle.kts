@@ -69,5 +69,5 @@ tasks.processResources {
 }
 
 tasks.jar {
-    archiveFileName.set("MiraChats-${project.version}.jar")
+    archiveFileName.set("MiraChats_1.21.11-26.3.jar")
 }
