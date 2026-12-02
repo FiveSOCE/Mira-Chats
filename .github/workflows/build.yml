@@ -33,7 +33,7 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: '9.1.0'
-      - run: gradle clean compileJava -PpaperApiVersion=26.3.build.263-stable -PcompileJavaVersion=25 -PbytecodeJavaVersion=25 --stacktrace
+      - run: gradle clean compileJava -PpaperApiVersion=26.3.build.264-stable -PcompileJavaVersion=25 -PbytecodeJavaVersion=25 --stacktrace
   build:
     needs: [compatibility-1-21-11, compatibility-26-3]
     if: github.event_name != 'pull_request'
