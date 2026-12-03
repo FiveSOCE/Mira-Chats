@@ -12,7 +12,7 @@ import org.bukkit.command.CommandSender;
 import org.bukkit.entity.Player;
 import org.bukkit.plugin.java.JavaPlugin;
 
-public final class MiraChats extends JavaPlugin {
+public class MiraChats extends JavaPlugin {
 
     private ItemLinkService itemLinkService;
     private SnapshotService snapshotService;
@@ -61,14 +61,14 @@ public final class MiraChats extends JavaPlugin {
                 20L * 60L
         );
 
-        getLogger().info("MiraChats enabled. Rich chat features are ready.");
+        getLogger().info("ValkyriaChats enabled. Rich chat features are ready.");
         getLogger().info("Chat bridge: " + chatBridge);
         getLogger().info("Server: " + getServer().getName() + " " + getServer().getVersion());
         getLogger().info("Essentials: " + pluginState("Essentials")
                 + ", EssentialsChat: " + pluginState("EssentialsChat")
                 + ", LuckPerms: " + pluginState("LuckPerms")
-                + ", MiraTags: " + pluginState("MiraTags")
-                + ", MiraFactions: " + pluginState("MiraFactions"));
+                + ", MiraTags: " + pluginState("ValkyriaTags")
+                + ", MiraFactions: " + pluginState("ValkyriaFactions"));
     }
 
     @Override
@@ -77,7 +77,7 @@ public final class MiraChats extends JavaPlugin {
             return handleChannel(sender, args);
         }
 
-        if (!command.getName().equalsIgnoreCase("mirachats")) {
+        if (!command.getName().equalsIgnoreCase("valkyriachats")) {
             return false;
         }
 
@@ -93,12 +93,12 @@ public final class MiraChats extends JavaPlugin {
             return true;
         }
 
-        if (!sender.hasPermission("mirachats.admin")) {
+        if (!sender.hasPermission("valkyriachats.admin")) {
             sender.sendMessage("§cYou do not have permission.");
             return true;
         }
 
-        sender.sendMessage("§5§lMiraChats §8>> §fVersion §d" + getPluginMeta().getVersion());
+        sender.sendMessage("§5§lValkyria §8>> §fVersion §d" + getPluginMeta().getVersion());
         sender.sendMessage("§7[item]: §f" + state("item-link.enabled"));
         sender.sendMessage("§7[inv]: §f" + state("inventory-link.enabled"));
         sender.sendMessage("§7[enderchest]: §f" + state("enderchest-link.enabled"));
@@ -109,8 +109,8 @@ public final class MiraChats extends JavaPlugin {
         sender.sendMessage("§7Essentials: §f" + pluginState("Essentials"));
         sender.sendMessage("§7EssentialsChat: §f" + pluginState("EssentialsChat"));
         sender.sendMessage("§7LuckPerms: §f" + pluginState("LuckPerms"));
-        sender.sendMessage("§7MiraTags: §f" + pluginState("MiraTags"));
-        sender.sendMessage("§7MiraFactions: §f" + pluginState("MiraFactions"));
+        sender.sendMessage("§7MiraTags: §f" + pluginState("ValkyriaTags"));
+        sender.sendMessage("§7MiraFactions: §f" + pluginState("ValkyriaFactions"));
         sender.sendMessage("§7Server: §f" + getServer().getVersion());
         return true;
     }
@@ -121,7 +121,7 @@ public final class MiraChats extends JavaPlugin {
             return true;
         }
 
-        if (!player.hasPermission("mirachats.channel")) {
+        if (!player.hasPermission("valkyriachats.channel")) {
             player.sendMessage("§cYou do not have permission.");
             return true;
         }
@@ -141,7 +141,7 @@ public final class MiraChats extends JavaPlugin {
         }
 
         channelService.set(player, mode);
-        player.sendMessage("§5§lMiraChats §8>> §7Chat channel set to §f" + mode.name().toLowerCase() + "§7.");
+        player.sendMessage("§5§lValkyria §8>> §7Chat channel set to §f" + mode.name().toLowerCase() + "§7.");
         return true;
     }
 

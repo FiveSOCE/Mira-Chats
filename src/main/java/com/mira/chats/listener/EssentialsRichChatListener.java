@@ -63,7 +63,7 @@ public final class EssentialsRichChatListener implements Listener {
 
         boolean itemRequested = plugin.getConfig().getBoolean("item-link.enabled", true)
                 && richService.containsItemPlaceholder(message)
-                && hasPermission(player, "item-link.permission", "mirachats.item");
+                && hasPermission(player, "item-link.permission", "valkyriachats.item");
 
         if (itemRequested) {
             ItemStack held = player.getInventory().getItemInMainHand();
@@ -74,7 +74,7 @@ public final class EssentialsRichChatListener implements Listener {
 
         boolean inventoryRequested = plugin.getConfig().getBoolean("inventory-link.enabled", true)
                 && richService.containsInventoryPlaceholder(message)
-                && hasPermission(player, "inventory-link.permission", "mirachats.inventory");
+                && hasPermission(player, "inventory-link.permission", "valkyriachats.inventory");
 
         if (inventoryRequested) {
             inventoryToken = snapshotService.createInventorySnapshot(player);
@@ -82,7 +82,7 @@ public final class EssentialsRichChatListener implements Listener {
 
         boolean enderChestRequested = plugin.getConfig().getBoolean("enderchest-link.enabled", true)
                 && richService.containsEnderChestPlaceholder(message)
-                && hasPermission(player, "enderchest-link.permission", "mirachats.enderchest");
+                && hasPermission(player, "enderchest-link.permission", "valkyriachats.enderchest");
 
         if (enderChestRequested) {
             enderChestToken = snapshotService.createEnderChestSnapshot(player);
@@ -91,7 +91,7 @@ public final class EssentialsRichChatListener implements Listener {
         boolean mentionsRequested = plugin.getConfig().getBoolean("mentions.enabled", true)
                 && player.hasPermission(plugin.getConfig().getString(
                         "mentions.permission",
-                        "mirachats.mentions"
+                        "valkyriachats.mentions"
                 ))
                 && richService.containsMention(message);
 

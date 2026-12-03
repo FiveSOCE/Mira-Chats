@@ -1,1 +1,1 @@
-rootProject.name = "Mira-Chats"
+rootProject.name = "Valkyria-Chats"

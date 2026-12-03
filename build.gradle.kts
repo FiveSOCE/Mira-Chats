@@ -5,8 +5,8 @@ plugins {
     java
 }
 
-group = "com.mira"
-version = "0.3.2"
+group = "com.valkyria"
+version = "0.3.3"
 
 repositories {
     mavenCentral()
@@ -69,5 +69,5 @@ tasks.processResources {
 }
 
 tasks.jar {
-    archiveFileName.set("MiraChats_1.21.11-26.3.jar")
+    archiveFileName.set("ValkyriaChats_1.21.11-26.3.jar")
 }

@@ -37,7 +37,7 @@ public final class ItemChatListener implements Listener {
             plugin.getLogger().info("Caught [item] from " + player.getName());
         }
 
-        String permission = plugin.getConfig().getString("item-link.permission", "mirachats.item");
+        String permission = plugin.getConfig().getString("item-link.permission", "valkyriachats.item");
         if (permission != null && !permission.isBlank() && !player.hasPermission(permission)) {
             if (plugin.getConfig().getBoolean("debug", false)) {
                 plugin.getLogger().info("Player " + player.getName() + " lacks " + permission);

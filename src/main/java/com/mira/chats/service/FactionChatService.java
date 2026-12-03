@@ -25,7 +25,7 @@ public final class FactionChatService {
             return Component.empty();
         }
 
-        Plugin factionsPlugin = plugin.getServer().getPluginManager().getPlugin("MiraFactions");
+        Plugin factionsPlugin = plugin.getServer().getPluginManager().getPlugin("ValkyriaFactions");
         if (factionsPlugin == null || !factionsPlugin.isEnabled()) {
             return Component.empty();
         }
@@ -69,7 +69,7 @@ public final class FactionChatService {
         } catch (Throwable throwable) {
             if (plugin.getConfig().getBoolean("debug", false)) {
                 plugin.getLogger().warning(
-                        "MiraFactions chat prefix bridge failed for "
+                        "ValkyriaFactions chat prefix bridge failed for "
                                 + player.getName()
                                 + ": "
                                 + throwable.getMessage()

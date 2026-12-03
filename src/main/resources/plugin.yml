@@ -1,8 +1,9 @@
-name: MiraChats
+name: ValkyriaChats
 version: '${version}'
-main: com.mira.chats.MiraChats
+main: com.valkyria.chats.ValkyriaChats
+provides: [MiraChats]
 api-version: '1.21'
-description: Rich chat enhancements for the Mira ecosystem.
+description: Rich chat enhancements for the Valkyria ecosystem.
 authors: [FiveSOCE]
 
 softdepend:
@@ -11,45 +12,46 @@ softdepend:
   - LuckPerms
   - Vault
   - PlaceholderAPI
-  - MiraTags
-  - MiraCore
-  - MiraFactions
+  - ValkyriaTags
+  - ValkyriaCore
+  - ValkyriaFactions
 
 commands:
-  mirachats:
-    description: MiraChats diagnostics and internal snapshot viewer.
-    usage: /mirachats
+  valkyriachats:
+    description: ValkyriaChats diagnostics and internal snapshot viewer.
+    usage: /valkyriachats
+    aliases: [mirachats]
   mchannel:
-    description: Select MiraChats chat channel mode.
+    description: Select ValkyriaChats chat channel mode.
     usage: /mchannel <auto|global|local>
     aliases: [mch]
 
 permissions:
-  mirachats.item:
+  valkyriachats.item:
     description: Allows a player to link the item in their main hand with [item].
     default: true
-  mirachats.inventory:
+  valkyriachats.inventory:
     description: Allows a player to link an inventory snapshot with [inv].
     default: true
-  mirachats.enderchest:
+  valkyriachats.enderchest:
     description: Allows a player to link an ender chest snapshot with [enderchest].
     default: true
-  mirachats.mentions:
+  valkyriachats.mentions:
     description: Allows clickable player mentions.
     default: true
-  mirachats.channel:
+  valkyriachats.channel:
     description: Allows /mchannel.
     default: true
-  mirachats.admin:
-    description: Allows MiraChats diagnostics.
+  valkyriachats.admin:
+    description: Allows ValkyriaChats diagnostics.
     default: op
-  mirachats.*:
-    description: Grants all MiraChats permissions.
+  valkyriachats.*:
+    description: Grants all ValkyriaChats permissions.
     default: op
     children:
-      mirachats.item: true
-      mirachats.inventory: true
-      mirachats.enderchest: true
-      mirachats.mentions: true
-      mirachats.channel: true
-      mirachats.admin: true
+      valkyriachats.item: true
+      valkyriachats.inventory: true
+      valkyriachats.enderchest: true
+      valkyriachats.mentions: true
+      valkyriachats.channel: true
+      valkyriachats.admin: true

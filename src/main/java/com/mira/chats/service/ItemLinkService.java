@@ -187,7 +187,7 @@ public final class ItemLinkService {
                         "Click to view inventory snapshot",
                         NamedTextColor.GRAY
                 )))
-                .clickEvent(ClickEvent.runCommand("/mirachats viewinv " + token));
+                .clickEvent(ClickEvent.runCommand("/valkyriachats viewinv " + token));
     }
 
     private Component createEnderChestLink(Player sender, String token) {
@@ -200,7 +200,7 @@ public final class ItemLinkService {
                         "Click to view ender chest snapshot",
                         NamedTextColor.GRAY
                 )))
-                .clickEvent(ClickEvent.runCommand("/mirachats viewec " + token));
+                .clickEvent(ClickEvent.runCommand("/valkyriachats viewec " + token));
     }
 
     private Component displayName(Player player) {

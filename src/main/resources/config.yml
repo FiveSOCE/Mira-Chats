@@ -4,23 +4,23 @@ item-link:
   enabled: true
   placeholder: "[item]"
   case-sensitive: false
-  permission: "mirachats.item"
+  permission: "valkyriachats.item"
 
 inventory-link:
   enabled: true
   placeholder: "[inv]"
   case-sensitive: false
-  permission: "mirachats.inventory"
+  permission: "valkyriachats.inventory"
 
 enderchest-link:
   enabled: true
   placeholder: "[enderchest]"
   case-sensitive: false
-  permission: "mirachats.enderchest"
+  permission: "valkyriachats.enderchest"
 
 mentions:
   enabled: true
-  permission: "mirachats.mentions"
+  permission: "valkyriachats.mentions"
 
 channels:
   enabled: true

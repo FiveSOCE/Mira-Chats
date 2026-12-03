@@ -1,17 +1,17 @@
-# MiraChats
+# ValkyriaChats
 
-MiraChats enhances normal player chat with native item hover previews, clickable read-only inventory and Enderchest snapshots, player mentions, optional local/global channels, and faction prefixes while preserving the existing chat formatter.
+ValkyriaChats enhances normal player chat with native item hover previews, clickable read-only inventory and Enderchest snapshots, player mentions, optional local/global channels, and faction prefixes while preserving the existing chat formatter.
 
 ## Downloads and compatibility
 
 | Server target | Java | Final JAR name | Download |
 | --- | --- | --- | --- |
-| **Paper 1.18.2** | 17 | `MiraChats_1.18.2.jar` | [Download 1.18.2 JAR](https://github.com/FiveSOCE/Mira-Chats/releases/download/dev-1.18.2/MiraChats_1.18.2.jar) |
-| **Paper 1.21.11–26.3** | Java 21 baseline; Paper 26.3 requires Java 25 | `MiraChats_1.21.11-26.3.jar` | [Modern releases (26.3 CI pending)](https://github.com/FiveSOCE/Mira-Chats/releases) |
+| **Paper 1.18.2** | 17 | `MiraChats_1.18.2.jar` | [Download 1.18.2 JAR](https://github.com/FiveSOCE/Valkyria-Chats/releases/download/dev-1.18.2/MiraChats_1.18.2.jar) |
+| **Paper 1.21.11–26.3** | Java 21 baseline; Paper 26.3 requires Java 25 | `ValkyriaChats_1.21.11-26.3.jar` | [Modern releases (26.3 CI pending)](https://github.com/FiveSOCE/Valkyria-Chats/releases) |
 
 **Release status:** The Paper 1.18.2 JAR is directly linked above. The 26.3 modern JAR is pending CI validation and release publication; the modern row links to releases rather than a potentially missing asset. Compiled compatibility does not guarantee in-game testing. Paper 1.19–1.21.10 is not verified.
 
-[Legacy source](https://github.com/FiveSOCE/Mira-Chats/tree/compat/1.18.2) · [Modern source](https://github.com/FiveSOCE/Mira-Chats) · [All releases](https://github.com/FiveSOCE/Mira-Chats/releases)
+[Legacy source](https://github.com/FiveSOCE/Valkyria-Chats/tree/compat/1.18.2) · [Modern source](https://github.com/FiveSOCE/Valkyria-Chats) · [All releases](https://github.com/FiveSOCE/Valkyria-Chats/releases)
 
 ## Dependencies and installation
 
@@ -20,24 +20,24 @@ MiraChats enhances normal player chat with native item hover previews, clickable
 **Safe upgrade:** Never install both builds simultaneously. Back up plugin data before replacing the JAR.
 
 - **Required:** Paper matching the chosen release and the correct Java runtime. The plugin descriptor does not declare a hard dependency on another plugin.
-- **Optional integrations:** EssentialsX, EssentialsXChat, LuckPerms, Vault, PlaceholderAPI, MiraTags, MiraCore and MiraFactions. These are declared as soft dependencies.
-- **Chat formatting:** EssentialsXChat can remain responsible for the standard chat format; MiraChats adds rich components and optional faction prefixes without replacing the standard prefix/name format.
+- **Optional integrations:** EssentialsX, EssentialsXChat, LuckPerms, Vault, PlaceholderAPI, ValkyriaTags, ValkyriaCore and ValkyriaFactions. These are declared as soft dependencies.
+- **Chat formatting:** EssentialsXChat can remain responsible for the standard chat format; ValkyriaChats adds rich components and optional faction prefixes without replacing the standard prefix/name format.
 
 ## Permissions
 
 | Permission | Default | Purpose |
 | --- | --- | --- |
-| `mirachats.item` | Everyone | Share the held item with `[item]` and native hover information. |
-| `mirachats.inventory` | Everyone | Link read-only inventory snapshots using `[inv]`. |
-| `mirachats.enderchest` | Everyone | Link read-only Enderchest snapshots using `[enderchest]`. |
-| `mirachats.mentions` | Everyone | Use clickable online-player mentions. |
-| `mirachats.channel` | Everyone | Use `/mchannel`. |
-| `mirachats.admin` | OP | Access diagnostics via `/mirachats`. |
-| `mirachats.*` | OP | Grant all MiraChats permissions. |
+| `valkyriachats.item` | Everyone | Share the held item with `[item]` and native hover information. |
+| `valkyriachats.inventory` | Everyone | Link read-only inventory snapshots using `[inv]`. |
+| `valkyriachats.enderchest` | Everyone | Link read-only Enderchest snapshots using `[enderchest]`. |
+| `valkyriachats.mentions` | Everyone | Use clickable online-player mentions. |
+| `valkyriachats.channel` | Everyone | Use `/mchannel`. |
+| `valkyriachats.admin` | OP | Access diagnostics via `/valkyriachats`. |
+| `valkyriachats.*` | OP | Grant all ValkyriaChats permissions. |
 
 ## Rich chat features
 
-MiraChats keeps EssentialsXChat in charge of the normal chat format and enriches only special message fragments.
+ValkyriaChats keeps EssentialsXChat in charge of the normal chat format and enriches only special message fragments.
 
 ### `[item]`
 
@@ -80,7 +80,7 @@ The mention can be clicked to prefill:
 
 ### Chat channels
 
-Players with `mirachats.channel` can use:
+Players with `valkyriachats.channel` can use:
 
 - `/mchannel auto` - let EssentialsXChat choose the normal chat scope
 - `/mchannel global` - send to all online players
@@ -90,7 +90,7 @@ Default local radius: `100` blocks.
 
 ## Faction chat prefix
 
-When MiraFactions v0.2.23+ is installed, MiraChats prepends the sender's faction before the normal EssentialsXChat/LuckPerms format.
+When ValkyriaFactions v0.2.23+ is installed, ValkyriaChats prepends the sender's faction before the normal EssentialsXChat/LuckPerms format.
 
 Examples:
 
@@ -105,19 +105,19 @@ The faction prefix is controlled by the `factions` section in `config.yml`.
 
 Operators can run:
 
-`/mirachats`
+`/valkyriachats`
 
 On a server using EssentialsXChat it should report:
 
 `Chat bridge: EssentialsXChat`
 
-Set `debug: true` in `plugins/MiraChats/config.yml` for rich-chat logging.
+Set `debug: true` in `plugins/ValkyriaChats/config.yml` for rich-chat logging.
 
 ## Commands
 
 | Command | Purpose |
 | --- | --- |
-| `/mirachats` | Plugin diagnostics and internal snapshot viewer. |
+| `/valkyriachats` | Plugin diagnostics and internal snapshot viewer. |
 | `/mchannel auto` | Use the normal chat scope. |
 | `/mchannel global` | Send to all online players. |
 | `/mchannel local` | Chat within the configured local radius. |
