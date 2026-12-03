@@ -7,9 +7,9 @@ ValkyriaChats enhances normal player chat with native item hover previews, click
 | Server target | Java | Final JAR name | Download |
 | --- | --- | --- | --- |
 | **Paper 1.18.2** | 17 | `MiraChats_1.18.2.jar` | [Download 1.18.2 JAR](https://github.com/FiveSOCE/Valkyria-Chats/releases/download/dev-1.18.2/MiraChats_1.18.2.jar) |
-| **Paper 1.21.11–26.3** | Java 21 baseline; Paper 26.3 requires Java 25 | `ValkyriaChats_1.21.11-26.3.jar` | [Modern releases (26.3 CI pending)](https://github.com/FiveSOCE/Valkyria-Chats/releases) |
+| **Paper 1.21.11–26.3** | Java 21 baseline; Paper 26.3 requires Java 25 | `ValkyriaChats_1.21.11-26.3.jar` | [Download modern JAR](https://github.com/FiveSOCE/Valkyria-Chats/releases/download/valkyria-modern-1.21.11-26.3/ValkyriaChats_1.21.11-26.3.jar) |
 
-**Release status:** The Paper 1.18.2 JAR is directly linked above. The 26.3 modern JAR is pending CI validation and release publication; the modern row links to releases rather than a potentially missing asset. Compiled compatibility does not guarantee in-game testing. Paper 1.19–1.21.10 is not verified.
+**Build status:** The modern Valkyria JAR has passed the Paper 1.21.11 and 26.3 API compilation checks and has been published. The release asset has been verified via GitHub. In-game runtime testing remains outstanding. Paper 1.19–1.21.10 is not verified.
 
 [Legacy source](https://github.com/FiveSOCE/Valkyria-Chats/tree/compat/1.18.2) · [Modern source](https://github.com/FiveSOCE/Valkyria-Chats) · [All releases](https://github.com/FiveSOCE/Valkyria-Chats/releases)
 
